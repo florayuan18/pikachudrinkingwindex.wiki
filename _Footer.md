@@ -2,5 +2,5 @@
 ### Welcome to the PikachuDrinkingWindex Wiki!
 
 ## Pages:
-[Deployment Guide](https://github.com/florayuan18/pikachudrinkingwindex/wiki/Deployment-Guide)\
-[Github Guide]()
+### [Deployment Guide](https://github.com/florayuan18/pikachudrinkingwindex/wiki/Deployment-Guide)\
+### [Github Guide]()
