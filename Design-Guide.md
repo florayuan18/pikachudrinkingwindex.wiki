@@ -3,7 +3,14 @@
 ## Brainwrite:
 We all like video games and we want a way to look for new games to play. To do this, we can create a library of games that can be sorted by genre, difficulty, type, etc to find games that fit our preferences. Our aesthetic inspiration is an 80s arcade. Want bright colors and large emphasis on good styling. Most of our technicals will involve databasing.
 
-## Theme: Retro games, neon colors, windex color??? #05c4c4
+## Theme
+- Retro games
+- neon colors
+- Windex color
+- #05c4c4
+### Alternate theme
+- Neon blue to neon red
+
 ![](https://i.redd.it/axdvmy184z281.jpg)
 ### Nav Bar:
 * Home: scroll transitions, banner with name (WindexGames), adorable logo, very short description of features
