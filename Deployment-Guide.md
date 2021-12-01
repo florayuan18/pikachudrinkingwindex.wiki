@@ -22,13 +22,20 @@
 ## VNC Viewer
 1. create account on personal computer
 2. download VNC Viewer on personal computer and on the Raspberry Pi
-
+3. in VNC Viewer application, select "computers" from the sidebar and then select the raspberry pi computer (Name: ...)
 
 ## set up Java Web on Raspberry Pi
+### In terminal...
 1. install necessary packages
 `sudo apt install & sudo upgrade
 sudo apt install default-jre default-jdk maven`
-2. cloning necessary packages
+2. clone the repository
+`cd` and `cd~` to navigate to home directory
+`git clone https://github.com/florayuan18/pikachudrinkingwindex.git`
+3. run the repository
+`cd pikachudrinkingwindex`
+`sudo mvn spring-boot:run`
+4. test site on raspberry pi browser (Chromium) using localhost:8080
 
 ## setting up a Java web application on Raspberry Pi
-1. 
+1. ...
