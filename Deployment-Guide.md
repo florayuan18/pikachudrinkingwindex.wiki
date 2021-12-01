@@ -14,18 +14,18 @@ Overview here...\
 - Monitor
 - Keyboard & Mouse
 
-## Raspberry Pi
+## Using Raspberry Pi
 1. connect power source
 2. connect mouse through USB port
 3. connect to monitor to view through an HDMI cable
 4. power up the pi, login and get setup
 
-## VNC Viewer
+## Using VNC Viewer
 1. create account on personal computer
 2. download VNC Viewer on personal computer and on the Raspberry Pi
 3. in VNC Viewer application, select "computers" from the sidebar and then select the raspberry pi computer (Name: ...)
 
-## Set up Java web on Raspberry Pi
+## Setting up Java web on Raspberry Pi
 In terminal:
 1. install necessary packages\
 `sudo apt install & sudo upgrade`\
@@ -38,7 +38,7 @@ In terminal:
 `sudo mvn spring-boot:run`
 4. test site on Raspberry Pi browser (Chromium) using "localhost:8080"
 
-## Create a service on Raspberry Pi
+## Creating a service on Raspberry Pi
 Execute these lines in terminal:
 1. `cd /etc/systemd/system/`
 2. `sudo touch AllHailTheHolyScrumMaster.service`
@@ -50,8 +50,11 @@ Execute these lines in terminal:
 8. `sudo nginx -t`
 9. `sudo systemctl restart nginx`
 
-## Create a custom domain name using Freenom
+## Creating a custom domain name using Freenom
 * ...
 
 ## Port forwarding
+* ...
+
+## Updating the Web Server
 * ...
