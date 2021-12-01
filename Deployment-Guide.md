@@ -35,7 +35,7 @@
 3. run the repository\
 `cd pikachudrinkingwindex`\
 `sudo mvn spring-boot:run`
-4. test site on raspberry pi browser (Chromium) using localhost:8080
+4. test site on raspberry pi browser (Chromium) using "localhost:8080"
 
 ## setting up a Java web application on Raspberry Pi
 1. ...
