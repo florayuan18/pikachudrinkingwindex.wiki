@@ -7,7 +7,7 @@
 - make website accessible to others
 - not just local system
 
-## Set up
+## Materials
 - Raspberry Pi (Raspberry Pi 400 Unit Keyboard)
 - VNC Viewer (on both Pi and on host)
 - Monitor
@@ -24,7 +24,7 @@
 2. download VNC Viewer on personal computer and on the Raspberry Pi
 3. in VNC Viewer application, select "computers" from the sidebar and then select the raspberry pi computer (Name: ...)
 
-## set up Java Web on Raspberry Pi
+## Set up Java web on Raspberry Pi
 In terminal:
 1. install necessary packages\
 `sudo apt install & sudo upgrade`\
@@ -37,7 +37,7 @@ In terminal:
 `sudo mvn spring-boot:run`
 4. test site on Raspberry Pi browser (Chromium) using "localhost:8080"
 
-## create a service on Raspberry Pi
+## Create a service on Raspberry Pi
 Execute these lines in terminal:
 1. `cd /etc/systemd/system/`
 2. `sudo touch AllHailTheHolyScrumMaster.service`
@@ -48,3 +48,8 @@ Execute these lines in terminal:
 7. `sudo ln -s /etc/nginx/sites-available/AllHailTheHolyScrumMaster /etc/nginx/sites-enabled`
 8. `sudo nginx -t`
 9. `sudo systemctl restart nginx`
+
+## Create a custom domain name using Freenom
+* ...
+
+## Port forwarding
