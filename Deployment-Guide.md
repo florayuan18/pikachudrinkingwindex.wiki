@@ -26,14 +26,14 @@
 
 ## set up Java Web on Raspberry Pi
 ### In terminal...
-1. install necessary packages
-`sudo apt install & sudo upgrade
-sudo apt install default-jre default-jdk maven`
+1. install necessary packages\
+`sudo apt install & sudo upgrade`\
+`sudo apt install default-jre default-jdk maven`
 2. clone the repository\
 `cd` for navigating files and `cd~` to navigate to home directory\
 `git clone https://github.com/florayuan18/pikachudrinkingwindex.git`
-3. run the repository
-`cd pikachudrinkingwindex`
+3. run the repository\
+`cd pikachudrinkingwindex`\
 `sudo mvn spring-boot:run`
 4. test site on raspberry pi browser (Chromium) using localhost:8080
 
