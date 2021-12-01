@@ -25,7 +25,7 @@
 3. in VNC Viewer application, select "computers" from the sidebar and then select the raspberry pi computer (Name: ...)
 
 ## set up Java Web on Raspberry Pi
-### In terminal...
+### In terminal:
 1. install necessary packages\
 `sudo apt install & sudo upgrade`\
 `sudo apt install default-jre default-jdk maven`
@@ -35,7 +35,16 @@
 3. run the repository\
 `cd pikachudrinkingwindex`\
 `sudo mvn spring-boot:run`
-4. test site on raspberry pi browser (Chromium) using "localhost:8080"
+4. test site on Raspberry Pi browser (Chromium) using "localhost:8080"
 
-## setting up a Java web application on Raspberry Pi
-1. ...
+## create a service on Raspberry Pi
+Execute these lines in terminal:
+1. `cd /etc/systemd/system/`
+2. `sudo touch AllHailTheHolyScrumMaster.service`
+3. `sudo systemctl start AllHailTheHolyScrumMaster`
+4. `sudo systemctl status AllHailTheHolyScrumMaster`
+5. `cd /etc/nginx/sites-available`
+6. `sudo touch AllHailTheHolyScrumMaster`
+7. `sudo ln -s /etc/nginx/sites-available/AllHailTheHolyScrumMaster /etc/nginx/sites-enabled`
+8. `sudo nginx -t`
+9. `sudo systemctl restart nginx`
