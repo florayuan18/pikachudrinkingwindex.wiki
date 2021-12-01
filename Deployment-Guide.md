@@ -29,8 +29,8 @@
 1. install necessary packages
 `sudo apt install & sudo upgrade
 sudo apt install default-jre default-jdk maven`
-2. clone the repository
-`cd` and `cd~` to navigate to home directory
+2. clone the repository\
+`cd` for navigating files and `cd~` to navigate to home directory\
 `git clone https://github.com/florayuan18/pikachudrinkingwindex.git`
 3. run the repository
 `cd pikachudrinkingwindex`
