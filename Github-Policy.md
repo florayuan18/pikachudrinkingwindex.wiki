@@ -20,4 +20,12 @@
 - Tasks must be completed in the week assigned unless deadlines are extended
 - Members must look 3 weeks ahead to plan accordingly
 
+## Pull Requests
+- Members will try not force pushes by and instead discuss with others in the team to problem solve
+- Topic branches will be used for pull requests
+- Team members will tell one another when they have pushed to the topic branch
+- Team members will pull changes by the end of each class period
+- For larger technicals, pull requests will be drafted and created
+- Members can push commits from the topic branch and add them to the pull request
+- Other members will review proposed changes, add review comments, and possibly add their own commits to the pull request
 
