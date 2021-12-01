@@ -25,7 +25,7 @@
 3. in VNC Viewer application, select "computers" from the sidebar and then select the raspberry pi computer (Name: ...)
 
 ## set up Java Web on Raspberry Pi
-### In terminal:
+In terminal:
 1. install necessary packages\
 `sudo apt install & sudo upgrade`\
 `sudo apt install default-jre default-jdk maven`
