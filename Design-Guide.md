@@ -5,9 +5,9 @@ We all like video games and we want a way to look for new games to play. To do t
 
 ## Theme: Retro games, neon colors, windex color??? #05c4c4
 (adorable logo)
-# Nav Bar: Home, Search, My Collection, Login, About Us
-# Home: scroll transitions, banner with name (WindexGames), adorable logo, very short description of features
-# Search page: Game API - search function, filter by category, cards, spotlight
+### Nav Bar: Home, Search, My Collection, Login, About Us
+### Home: scroll transitions, banner with name (WindexGames), adorable logo, very short description of features
+### Search page: Game API - search function, filter by category, cards, spotlight
 	* My Collection: button to add new games to this page
 	* Login: create account, username and password
-# About Us: longer description of features, GitHub links and individual about us
+### About Us: longer description of features, GitHub links and individual about us
