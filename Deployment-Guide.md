@@ -1,7 +1,6 @@
 # Deployment Guide for PikachuDrinkingWindex
 
-Overview here...\
-[Flora's Example](https://docs.google.com/presentation/d/1-afmt3XGlzlVqjwS8Ign6y61j-st1VhoFk3uwW3o6Sk/edit#slide=id.gfb5acf7e8b_0_0)
+This is the deployment guide for PikachuDrinkingWindex.
 
 ## Purpose
 - move a website from a local environment to live servers
@@ -51,10 +50,24 @@ Execute these lines in terminal:
 9. `sudo systemctl restart nginx`
 
 ## Creating a custom domain name using Freenom
-* ...
+1. head to freenom.com
+2. make a Freenom account (Recommend personal google account)
+3. create a new domain
+4. choose between (recommend .cf)
+5. once domain is created head over to "services"
+6. click my domains
+7. click "Manage Domain"
+8. then click on "Manage Freenom DNS"
+9. head to "Register glue records"
+10. obtain your external IP address using "What is my IP Address"
 
 ## Port forwarding
-* ...
+1. login to home router app/web
+2. setup your router to forward TCP/UDP to raspberry pi server
+3. start your raspberry pi server using the sudo command
+4. Use sudo command to thonny ( run this or you may get some errors when running your website on multiple devices)
+5. check to make sure that you have port 80
+6. test your website on any browser
 
 ## Updating the Web Server
 * ...
