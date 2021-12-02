@@ -59,8 +59,8 @@ Execute these lines in terminal:
 7. click "Manage Domain"
 8. then click on "Manage Freenom DNS"
 9. head to "Register glue records"
-10. obtain your external IP address using "What is my IP Address"
-![freenomimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/freenom.png)
+10. obtain your external IP address using "What is my IP Address"\
+![freenomimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/freenom.pn)
 
 ## Port forwarding
 1. login to home router app/web
@@ -68,8 +68,8 @@ Execute these lines in terminal:
 3. start your raspberry pi server using the sudo command
 4. Use sudo command to thonny (run this or you may get some errors when running your website on multiple devices)
 5. check to make sure that you have port 80
-6. test your website on any browser
-![portforwardingimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/portforward.png)
+6. test your website on any browser\
+![portforwardingimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/portforward.pn)
 
 ### Sources
 * https://csa.nighthawkcodingsociety.com/course/deploy
