@@ -29,3 +29,11 @@
 - Members can push commits from the topic branch and add them to the pull request
 - Other members will review proposed changes, add review comments, and possibly add their own commits to the pull request
 
+## Branches Techniques
+- Individual technicals will be conducted on separate branches
+- Git-checkout will be used to update individual branches
+- Only merge after checking with other members to prevent merging errors
+- Rebasing can be for the entire branch or just a single commit
+
+## Forks
+- No forks (independent of the original repository) will be used
