@@ -60,6 +60,7 @@ Execute these lines in terminal:
 8. then click on "Manage Freenom DNS"
 9. head to "Register glue records"
 10. obtain your external IP address using "What is my IP Address"
+![freenomimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/freenom.png)
 
 ## Port forwarding
 1. login to home router app/web
@@ -68,7 +69,7 @@ Execute these lines in terminal:
 4. Use sudo command to thonny (run this or you may get some errors when running your website on multiple devices)
 5. check to make sure that you have port 80
 6. test your website on any browser
-![portforwardingimage](https://drive.google.com/file/d/19i3JQP6MZbQh5jGCJxMS24sXjP7hNZ2-/view?usp=sharing)
+![portforwardingimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/portforward.png)
 
 ### Sources
 * https://csa.nighthawkcodingsociety.com/course/deploy
