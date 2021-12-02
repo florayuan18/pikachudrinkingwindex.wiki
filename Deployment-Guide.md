@@ -65,9 +65,11 @@ Execute these lines in terminal:
 1. login to home router app/web
 2. setup your router to forward TCP/UDP to raspberry pi server
 3. start your raspberry pi server using the sudo command
-4. Use sudo command to thonny ( run this or you may get some errors when running your website on multiple devices)
+4. Use sudo command to thonny (run this or you may get some errors when running your website on multiple devices)
 5. check to make sure that you have port 80
 6. test your website on any browser
+![portforwardingimage](https://drive.google.com/file/d/19i3JQP6MZbQh5jGCJxMS24sXjP7hNZ2-/view?usp=sharing)
 
-## Updating the Web Server
-* ...
+### Sources
+* https://csa.nighthawkcodingsociety.com/course/deploy
+* https://docs.google.com/presentation/d/1-afmt3XGlzlVqjwS8Ign6y61j-st1VhoFk3uwW3o6Sk/edit?usp=sharing
