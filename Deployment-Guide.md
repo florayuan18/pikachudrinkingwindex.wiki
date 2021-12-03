@@ -1,6 +1,6 @@
 # Deployment Guide for PikachuDrinkingWindex
 
-This is the deployment guide for PikachuDrinkingWindex. Deploying on DEC 10TH. Back up person to deploy is Flora.
+This is the deployment guide for PikachuDrinkingWindex. Deploying on DEC 10TH. Back up person to deploy is Flora. Weekly deployment.
 
 ### Process
 ## Materials
