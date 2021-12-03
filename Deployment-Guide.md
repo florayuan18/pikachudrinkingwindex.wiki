@@ -1,14 +1,10 @@
 # Deployment Guide for PikachuDrinkingWindex
 
-This is the deployment guide for PikachuDrinkingWindex. DEC 10TH.
+This is the deployment guide for PikachuDrinkingWindex. Deploying on DEC 10TH. Back up person to deploy is Flora.
 
-## Purpose
-- move a website from a local environment to live servers
-- make website accessible to others
-- not just local system
-
+### Process
 ## Materials
-- Raspberry Pi (Raspberry Pi 400 Unit Keyboard)
+- Raspberry Pi (Raspberry Pi 400 Unit Keyboard) _this is the hardware we will use_
 - VNC Viewer (on both Pi and on host)
 - Monitor
 - Keyboard & Mouse
@@ -70,6 +66,14 @@ Execute these lines in terminal:
 5. check to make sure that you have port 80
 6. test your website on any browser\
 ![portforwardingimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/portforward.pn)
+
+## Update Deployment
+1. clone the repository\
+`cd` for navigating files and `cd~` to navigate to home directory\
+`git clone https://github.com/florayuan18/pikachudrinkingwindex.git`
+2. run the repository\
+`cd pikachudrinkingwindex`\
+`sudo mvn spring-boot:run`
 
 ### Sources
 * https://csa.nighthawkcodingsociety.com/course/deploy
