@@ -1,5 +1,5 @@
 ## [Wireframe](https://docs.google.com/presentation/d/1bv--S9_jOwYo-GynX0uEnSAN2nPqQGaUkrtaWwmMdtM/edit?usp=sharing)
-## 13 Technicals:
+## 13 Key Ideas:
 1. Video Game api
 2. Database for “Collection” feature (games you saved for later)
 3. Search function
