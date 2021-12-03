@@ -1,6 +1,6 @@
 # Deployment Guide for PikachuDrinkingWindex
 
-This is the deployment guide for PikachuDrinkingWindex.
+This is the deployment guide for PikachuDrinkingWindex. DEC 10TH.
 
 ## Purpose
 - move a website from a local environment to live servers
