@@ -2,7 +2,7 @@
 
 This is the deployment guide for PikachuDrinkingWindex. Deploying on DEC 10TH. Back up person to deploy is Flora. Weekly deployment.
 
-### Process
+### Process:
 ## Materials
 - Raspberry Pi (Raspberry Pi 400 Unit Keyboard) _this is the hardware we will use_
 - VNC Viewer (on both Pi and on host)
@@ -75,7 +75,7 @@ Execute these lines in terminal:
 `cd pikachudrinkingwindex`\
 `sudo mvn spring-boot:run`
 
-### Sources
+### Sources:
 * https://csa.nighthawkcodingsociety.com/course/deploy
 * https://docs.google.com/presentation/d/1-afmt3XGlzlVqjwS8Ign6y61j-st1VhoFk3uwW3o6Sk/edit?usp=sharing
 * https://github.com/nighthawkcoders/nighthawk_csp
