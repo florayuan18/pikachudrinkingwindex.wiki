@@ -1,3 +1,7 @@
+## Week 3
+(insert highlighting the ability to access data Asynchronously and a Database with CRUD operations integrated into a page of the project)
+
+
 ## Week 1
 
 Technical [Brainstorm](https://docs.google.com/document/d/1LYjTZ1j-ZUPGPqn2R9at4_C9VHX11JZJvOJ16t-HXBg/edit?usp=sharing):
