@@ -69,7 +69,7 @@ Execute these lines in terminal:
 
 ## Update Deployment
 1. navigate to directory\
-`cd` to default and `cd pikachudrinkingwindex` to navigate to project\
+`cd` to default and `cd pikachudrinkingwindex` to navigate to project
 2. update the repository\
 `git pull`
 2. update procedures\
