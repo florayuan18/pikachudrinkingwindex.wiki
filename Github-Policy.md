@@ -37,3 +37,15 @@
 
 ## Forks
 - No forks (independent of the original repository) will be used
+
+
+# Week 3
+## Commits
+- Calvin: He worked on getting the new FRQs to work on his page, specifically creating a .java file for the order [FRQ](https://github.com/florayuan18/pikachudrinkingwindex/commit/8821ca1cd2fa2ad6357a82fce79db91de9cf3494).
+- Kira: She worked on updating her "about us" page with the FRQs as well, finalizing the controller for the light [sequence](https://github.com/florayuan18/pikachudrinkingwindex/commit/b32a4428b2534f39171615c5ce9dc589ce7a9673)
+- Maggie: She worked on the FRQs as well, creating a controller for the order [FRQ](https://github.com/florayuan18/pikachudrinkingwindex/commit/0f9bb6a6d7d93a4750cca432f8bb39ba5d595a1c)
+- Flora: She worked on the FRQs, as well as started updating the navigation bar to start creating a [theme](https://github.com/florayuan18/pikachudrinkingwindex/commit/30d3a2cfb5b0172359bce0e3131df9418f3e77e0).
+- Crystal: She updated the readme to include the timebox for the week 3 [material](https://github.com/florayuan18/pikachudrinkingwindex/commit/c5e518ee63ac61da98283e6d2029fcb538b077c8)
+
+## Pull Requests
+- Pull Request created for the design branch for implementing CSS into the main [branch](https://github.com/florayuan18/pikachudrinkingwindex/pull/43)
