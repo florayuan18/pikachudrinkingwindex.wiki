@@ -54,7 +54,7 @@
 
 # Week 3
 ## Commits
-- Calvin: He worked on getting the new FRQs to work on his page, specifically creating a .java file for the order [FRQ] (https://github.com/florayuan18/pikachudrinkingwindex/commit/8821ca1cd2fa2ad6357a82fce79db91de9cf3494).  He also made progress with the API.
+- Calvin: He worked on getting the new FRQs to work on his page, specifically creating a .java file for the order [FRQ](https://github.com/florayuan18/pikachudrinkingwindex/commit/8821ca1cd2fa2ad6357a82fce79db91de9cf3494).  He also made progress with the API.
 - Kira: She worked on updating her "about us" page with the FRQs as well, finalizing the controller for the light [sequence](https://github.com/florayuan18/pikachudrinkingwindex/commit/b32a4428b2534f39171615c5ce9dc589ce7a9673).  She also made progress with designing the website.
 - Maggie: She worked on the FRQs as well, creating a controller for the order [FRQ](https://github.com/florayuan18/pikachudrinkingwindex/commit/0f9bb6a6d7d93a4750cca432f8bb39ba5d595a1c)
 - Flora: She worked on the FRQs, as well as started updating the navigation bar to start creating a [theme](https://github.com/florayuan18/pikachudrinkingwindex/commit/30d3a2cfb5b0172359bce0e3131df9418f3e77e0).
