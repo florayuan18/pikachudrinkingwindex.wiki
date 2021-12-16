@@ -68,12 +68,13 @@ Execute these lines in terminal:
 ![portforwardingimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/portforward.pn)
 
 ## Update Deployment
-1. clone the repository\
-`cd` for navigating files and `cd~` to navigate to home directory\
-`git clone https://github.com/florayuan18/pikachudrinkingwindex.git`
-2. run the repository\
-`cd pikachudrinkingwindex`\
-`sudo mvn spring-boot:run`
+1. navigate to directory\
+`cd` to default and `cd pikachudrinkingwindex` to navigate to project\
+2. update the repository\
+`git pull`
+2. update procedures\
+`./mvnw package`\
+`sudo systemctl restart pikachudrinkingwindex.service`
 
 ### Sources:
 * https://csa.nighthawkcodingsociety.com/course/deploy
