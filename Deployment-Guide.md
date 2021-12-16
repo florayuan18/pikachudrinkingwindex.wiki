@@ -18,7 +18,7 @@ This is the deployment guide for PikachuDrinkingWindex. Deploying on DEC 10TH. B
 ## Using VNC Viewer
 1. create account on personal computer
 2. download VNC Viewer on personal computer and on the Raspberry Pi
-3. in VNC Viewer application, select "computers" from the sidebar and then select the raspberry pi computer (Name: ...)
+3. in VNC Viewer application, select "computers" from the sidebar and then select the raspberry pi computer (Name: raspberrypi)
 
 ## Setting up Java web on Raspberry Pi
 In terminal:
@@ -58,7 +58,7 @@ Execute these lines in terminal:
 8. then click on "Manage Freenom DNS"
 9. head to "Register glue records"
 10. obtain your external IP address using "What is my IP Address"\
-![freenomimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/freenom.pn)
+![freenom.png](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/freenom.png)
 
 ## Port forwarding
 1. login to home router app/web
@@ -67,7 +67,6 @@ Execute these lines in terminal:
 4. Use sudo command to thonny (run this or you may get some errors when running your website on multiple devices)
 5. check to make sure that you have port 80
 6. test your website on any browser\
-![portforwardingimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/portforward.pn)
 
 ## Update Deployment
 1. navigate to directory\
