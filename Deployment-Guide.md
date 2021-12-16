@@ -58,6 +58,7 @@ Execute these lines in terminal:
 9. head to "Register glue records"
 10. obtain your external IP address using "What is my IP Address"\
 ![freenomimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/freenom.pn)
+![nginx.png](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/nginx.png)
 
 ## Port forwarding
 1. login to home router app/web
@@ -76,7 +77,6 @@ Execute these lines in terminal:
 2. update procedures\
 `./mvnw package`\
 `sudo systemctl restart pikachudrinkingwindex.service`
-![nginx.png](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/nginx.png)
 
 ### Sources:
 * https://csa.nighthawkcodingsociety.com/course/deploy
