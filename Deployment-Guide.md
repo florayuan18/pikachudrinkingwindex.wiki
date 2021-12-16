@@ -45,6 +45,7 @@ Execute these lines in terminal:
 8. `sudo nginx -t`
 9. `sudo systemctl restart nginx`
 ![service.png](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/service.png)
+![nginx.png](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/nginx.png)
 
 ## Creating a custom domain name using Freenom
 1. head to freenom.com
@@ -58,7 +59,6 @@ Execute these lines in terminal:
 9. head to "Register glue records"
 10. obtain your external IP address using "What is my IP Address"\
 ![freenomimage](https://raw.githubusercontent.com/nighthawkcoders/nighthawk_csp/master/static/assets/freenom.pn)
-![nginx.png](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/nginx.png)
 
 ## Port forwarding
 1. login to home router app/web
