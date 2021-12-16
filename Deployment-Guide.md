@@ -66,7 +66,7 @@ Execute these lines in terminal:
 3. start your raspberry pi server using the sudo command
 4. Use sudo command to thonny (run this or you may get some errors when running your website on multiple devices)
 5. check to make sure that you have port 80
-6. test your website on any browser\
+6. test your website on any browser
 
 ## Update Deployment
 1. navigate to directory\
