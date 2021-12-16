@@ -35,6 +35,21 @@
 - Only merge after checking with other members to prevent merging errors
 - Rebasing can be for the entire branch or just a single commit
 
+## How to Create and Merge a Branch
+- Merging to master the most common way to integrate results of work back into the
+main code base
+- Integrated into the head of the target branch
+- Click checkout to switch to a branch (under Git)
+- Branches popup - Branches
+- Rebasing branches (git-rebase)
+- Rebasing from one branch to the other
+- Rebase operation integrates changes on feature branch to master branch by
+applying commits on top of current HEAD commit in master
+- Git | Rebase - choose target branch to which you want to rebase to
+- Can do rebasing from a particular commit instead of entire branch
+- Modify options and choose --onto
+- Enter the hash of the commit
+
 ## Forks
 - No forks (independent of the original repository) will be used
 
