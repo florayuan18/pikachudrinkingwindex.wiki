@@ -1,50 +1,50 @@
 # CSA VOCABULARY
 
-### Casting
+## Casting
 * specifically for Division
 * specifically for Truncating or Rounding
 
-### Wrapper Classes
+## Wrapper Classes
 * why wrap int, double
 
-### Concatenation
+## Concatenation
 * rules on mixed type Concatenation
 
-### Math class
+## Math class
 * specifically Random usage
 
-### Compound Boolean Expression
+## Compound Boolean Expression
 
-### Truth Tables
+## Truth Tables
 
-### De Morgan's Law
+## De Morgan's Law
 
-### Comparing
+## Comparing
 * Comparing Numbers
 * Comparing Strings
 * Comparing Objects
 
-### Loops
+## Loops
 * for loop, enhanced for loop
 * while loop versus do while loop
 * nested loops
 
-### Big O notation
+## Big O notation
 * Hash map
 * Binary Search
 * Single loop
 * Nested Loop
 
-### Classes
+## Classes
 * Creating a Class, describe Naming Conventions
 * Constructor, describe why there is no return
 * Accessor methods, relationship to getter
 * Mutator methods, relationship to setter, describe void return type
 * Static variables, Class variables
 * Static methods, Class methods
-* **this Keyword**
-> the variable of input in a constructor is the same as the instance variables
-> don't do `name = "name"` but do `this.name = name`
+### this Keyword
+1. the variable of input in a constructor is the same as the instance variables
+2. don't do `name = "name"` but do `this.name = name`
 * main method, tester methods
 * Inheritance, extends
 * Subclass constructor, super Keyword
