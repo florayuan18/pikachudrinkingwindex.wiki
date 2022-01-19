@@ -42,7 +42,9 @@
 * Mutator methods, relationship to setter, describe void return type
 * Static variables, Class variables
 * Static methods, Class methods
-* this Keyword
+**this Keyword**
+> the variable of input in a constructor is the same as the instance variables
+> don't do `name = "name"` but do `this.name = name`
 * main method, tester methods
 * Inheritance, extends
 * Subclass constructor, super Keyword
