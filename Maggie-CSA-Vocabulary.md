@@ -16,11 +16,21 @@
 
 ## Concatenation
 * Concatenation: Joining two strings - are there any special cases
-* Example: String s="Hello"+" You";
+```
+ if (rsvp == true){
+            option1 = "Thanks for attending. You will be served " + food() + ".";
+        }
+```
+
 
 ## Math class
 * The class Math contains methods for performing basic numeric operations such as the elementary exponential, logarithm, square root, and trigonometric functions
-* Example: double a = Math.random(); //generates number from 0 to 1 (but not 1)
+```
+   for (int i =0; i < playerA.length; i++) {
+            System.out.println("Roll the die for round " + round++);
+            playerA[i] = (int) ((Math.random() * 6) + 1);
+            playerB[i] = (int) ((Math.random() * 6) + 1);
+```
 
 ## Compound Boolean Expression
 * == equals
@@ -42,11 +52,47 @@
 ```
 
 ## Truth Tables
+*How two logical conditions are combined based on AND, OR, and NOT
+```
+ public static void main(String[] args)
+   {
+ 	boolean cleanedRoom = true;
+ 	boolean didHomework = false;
+ 	if (cleanedRoom && didHomework)
+ 	{
+     	System.out.println("You can go out");
+ 	}
+ 	else
+ 	{
+     	System.out.println("No, you can't go out");
+ 	}
+   }
+```
 
 ## De Morgan's Law
+* Not (A and B) is the same as Not A or Not B.
+* Not (A or B) is the same as Not A and Not B.
+* || is "or" and && is and. For ||, either statement has to be true in order for the boolean to be true, and for && both statements have to be true in order for the boolean to be true.
+
+```
+public static void main(String[] args) {
+    // The two boolean expressions below are equal
+    if (!(exampleVariableOne && exampleVariableTwo)) {
+      System.out.println("The boolean expression is true");
+    } else {
+      System.out.println("The boolean expression is false");
+    }
+    if (!exampleVariableOne || !exampleVariableTwo) {
+      System.out.println("The boolean expression is true");
+    } else {
+      System.out.println("The boolean expression is false");
+    }
+  }
+```
 
 ## Comparing
 * Comparing Numbers
+     * Primitive variables compared using ==, also known as the equality operator, should be compatible between argument types
 * Comparing Strings
 * Comparing Objects
 
