@@ -12,7 +12,7 @@
  * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.\
 > Example: Integer is a wrapper class of int\
 
-``ArrayList<Integer> myNumbers = new ArrayList<Integer>(); // Valid
+`ArrayList<Integer> myNumbers = new ArrayList<Integer>(); // Valid
 public class Main {
   public static void main(String[] args) {
     Integer myInt = 5;
@@ -22,7 +22,7 @@ public class Main {
     System.out.println(myDouble);
     System.out.println(myChar);
   }
-}``
+}`
 
 ## Concatenation
 * Concatenation: Joining two strings
@@ -32,22 +32,22 @@ public class Main {
 ## Math class
 * The class Math contains methods for performing basic numeric operations such as the elementary exponential, logarithm, square root, and trigonometric functions
 * random is a math class method
-```
+`
    for (int i =0; i < playerA.length; i++) {
             System.out.println("Roll the die for round " + round++);
             playerA[i] = (int) ((Math.random() * 6) + 1);
             playerB[i] = (int) ((Math.random() * 6) + 1);
-```
+`
 
 ## Compound Boolean Expression
 `if (score < 0 || score > 100)`
-     `{`
-         `System.out.println("Score has an illegal value.");`
-     `}`
-     `if (score >= 0 && score <= 100)`
-     `{`
-         `System.out.println("Score is in the range 0-100");`
-     `}`
+     {
+         System.out.println("Score has an illegal value.");
+     }
+     if (score >= 0 && score <= 100)
+     {
+         System.out.println("Score is in the range 0-100");
+     }`
 
 ## Truth Tables
 *How two logical conditions are combined based on AND, OR, and NOT
