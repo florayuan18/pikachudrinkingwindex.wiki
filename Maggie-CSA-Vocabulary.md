@@ -105,7 +105,7 @@ public static void main(String[] args) {
 * greater than or equal to is ">="
 * <= less than or equal to
 ### Comparing Numbers
-     * Primitive variables compared using ==, also known as the equality operator, should be compatible between argument types
+* Primitive variables compared using ==, also known as the equality operator, should be compatible between argument types
 ### Comparing Strings
 * By Using equals() Method
 * By Using == Operator
