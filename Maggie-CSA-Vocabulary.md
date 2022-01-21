@@ -9,19 +9,20 @@
  `(int)(99.9999) → Value of 99`
 
 ## Wrapper Classes
- * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.
-> Example: Integer is a wrapper class of int
-`ArrayList<Integer> myNumbers = new ArrayList<Integer>(); // Valid`\
-`public class Main {`
-  `public static void main(String[] args) {`
-    `Integer myInt = 5;`
-    `Double myDouble = 5.99;`
-    `Character myChar = 'A';`
-    `System.out.println(myInt);`
-    `System.out.println(myDouble);`
-    `System.out.println(myChar);`
-  `}`
-`}`
+ * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.\
+> Example: Integer is a wrapper class of int\
+
+``ArrayList<Integer> myNumbers = new ArrayList<Integer>(); // Valid
+public class Main {
+  public static void main(String[] args) {
+    Integer myInt = 5;
+    Double myDouble = 5.99;
+    Character myChar = 'A';
+    System.out.println(myInt);
+    System.out.println(myDouble);
+    System.out.println(myChar);
+  }
+}``
 
 ## Concatenation
 * Concatenation: Joining two strings
