@@ -214,6 +214,7 @@ class Main {
 * Has the same name as the class that it inside
 * Always public
 * the variable of input in a constructor is the same as the instance variables
+* has different parameters (cannot have multiple constructors with the same number of parameters)
 
 ### Accessor methods, relationship to getter
 * Always public
@@ -274,7 +275,11 @@ public class Dog extends Animal{
 }
 ```
 ### Subclass constructor, super Keyword
-* super refers to the base/parent class
+* Superclasses has common attributes and methods of subclasses which they can call upon without repeating code and/or modify
+* Subclasses extends superclasses, has an “”is-a” relationship
+* Super keyword can be used to call superclass’s constructor and methods
+* Constructors aren’t inherited, so if not explicitly written, java inserts super() in subclass constructor
+* Subclasses can override methods inherited from superclass
 ```
 protected void init() {
         super.name = "While";
