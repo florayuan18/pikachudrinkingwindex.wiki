@@ -214,10 +214,19 @@ class Main {
 ### Accessor methods, relationship to getter
 * Always public
 * make private variables available outside the class
+`//getters
+  public String getCompany(){
+    return company;
+  }
+`
 
 ### Mutator methods, relationship to setter, describe void return type
 * always public
 * updates the private variables in a class
+`//setters
+  public void setFirstName(String first){
+    this.firstName = first;
+  }`
 
 ### Static variables, Class variables
 * static variables are local to class not to object, keep the value across the objects
@@ -292,6 +301,15 @@ class Bike2 extends Vehicle{
 ### Object superclass methods: toString(), compare(), clone()
 * when you compare two objects, you implement the methods of toString();
 * toString() prints the contents of the object
+`//tostring method
+  public String toString(){
+      String tostring = "Company: " + this.company + "\n" +
+                        "First Name: " + this.firstName + "\n" +
+                        "Last Name: " + this.lastName + "\n" +
+                        "Birthday: " + this.birthday + "\n" +
+                        "Cake Flavor: " + this.cakeFlavor;
+      return tostring;
+  }`
 * compare() compares two class specific objects (x, y) given as parameters
        `int x = 30;
         int y = 30;
