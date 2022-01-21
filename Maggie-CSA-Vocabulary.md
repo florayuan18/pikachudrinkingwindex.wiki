@@ -2,6 +2,9 @@
 
 ## Casting
 * specifically for Division
+* * Casting: Assigning a variable to a specific data type
+* * Example: double d = num / (double) denom;
+
 * specifically for Truncating or Rounding
 
 ## Wrapper Classes
