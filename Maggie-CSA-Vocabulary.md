@@ -202,20 +202,113 @@ class Main {
 
 ## Classes
 ### Creating a Class, describe Naming Conventions
+* first letter is a capital letter
+`public class ThisIsAClass{}`
+
 ### Constructor, describe why there is no return
-### Accessor methods, relationship to getter
-### Mutator methods, relationship to setter, describe void return type
-### Static variables, Class variables
-### Static methods, Class methods
-### this Keyword
+* Has no return value
+* Has the same name as the class that it inside
+* Always public
 * the variable of input in a constructor is the same as the instance variables
+
+### Accessor methods, relationship to getter
+* Always public
+* make private variables available outside the class
+
+### Mutator methods, relationship to setter, describe void return type
+* always public
+* updates the private variables in a class
+
+### Static variables, Class variables
+* static variables are local to class not to object, keep the value across the objects
+
+### Static methods, Class methods
+* Static methods: one copy will be available across the objects
+`class.staticmethod()`
+
+### this Keyword
+* refers to the class itself
 * don't do `name = "name"` but do `this.name = name`
+
 ### main method, tester methods
+* entry point of execution
+`public static void main(String[] args) {
+        MaggiePayroll maggiepayroll = new MaggiePayroll();
+        System.out.println("Bonus threshold items are : " + maggiepayroll.computeBonusThreshold());
+        maggiepayroll.computeWages(10.0, 1.5);
+        maggiepayroll.printWages();
+    }`
+
 ### Inheritance, extends
+* uses the parent class to inherit methods and properties
+`public class Animal{
+[example information]
+}
+public class Dog extends Animal{
+}
+`
 ### Subclass constructor, super Keyword
-### Overloading a method, same name different parameters
+* super refers to the base/parent class
+`protected void init() {
+        super.name = "While";
+        long limit = super.size;
+        long[] f = new long[]{1};
+        while (limit-- > 0) {
+            super.setData(f[0]);
+            f = new long[]{f[0] * super.ratio};
+        }
+    }`
+
+### Overloading a method
+* same name different parameters
+` //overloaded constructor
+    public MaggiePasswordGenerator(int length,String prefix) {
+        this.prefix = prefix;
+        this.length = length;
+    }
+
+    //overloaded constructor
+    public MaggiePasswordGenerator(int length) {
+        this.prefix = "A";
+        this.length = length;
+    }`
+
 ### Overriding a method, same signature of a method
+* parent and child class have the same method name
+`class Vehicle{  
+  //defining a method  
+  void run(){System.out.println("Vehicle is running");}  
+}  
+//Creating a child class  
+class Bike2 extends Vehicle{  
+  //defining the same method as in the parent class  
+  void run(){System.out.println("Bike is running safely");} `
+
 ### Abstract Class, Abstract Method
+* cannot be instantiated
+* it can be used only as a parent class
+* cannot create objects
+
 ### Object superclass methods: toString(), compare(), clone()
-### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+* when you compare two objects, you implement the methods of toString();
+* toString() prints the contents of the object
+* compare() compares two class specific objects (x, y) given as parameters
+       `int x = 30;
+        int y = 30;
+        // as 30 equals 30,
+        // Output will be zero
+        System.out.println(Integer.compare(x, y));
+        int w = 15;
+        int z = 8;
+        // as 15 is greater than 8,
+        // Output will be a value greater than zero
+        System.out.println(Integer.compare(w, z));
+    }`
+
+### Late binding of object, referencing superclass object
+`Animal a = new Chicken(); Animal b = new Goat();`
+> a is a chicken object even though it is declared as an Animal object
+
 ### Polymorphism: any of overloading, overriding, late binding
+* a task that can perform a single action in different ways
+Vehicle is base class and it has a Drive method and car, van, SUV are the child objects derived from the Vehicle; Drive method can be called on car, van, SUV this is called polymorphism
