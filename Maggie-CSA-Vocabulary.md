@@ -94,18 +94,105 @@ public static void main(String[] args) {
 * Comparing Numbers
      * Primitive variables compared using ==, also known as the equality operator, should be compatible between argument types
 * Comparing Strings
+
 * Comparing Objects
 
 ## Loops
-* for loop, enhanced for loop
+* for loop
+   * for loop: Repeats a specific block of code for known number of times
+   * Parts: initialization, Boolean expression, and increment
+   * If true, loop executes statements in body | If false, exit for loop
+```
+   public static void main(String args[]) {
+      int [] numbers = {10, 20, 30, 40, 50};
+
+      for(int x : numbers ) {
+         System.out.print( x );
+         System.out.print(",");
+      }
+   }
+
+```
+* enhanced for loop
+```
+public static void main(String[] args)
+{
+	
+for (int num = 1; num <= 10; num++)
+	{
+		System.out.println(num+1);
+	}
+	System.out.println(“Loop Completed”);
+}
+```
+
 * while loop versus do while loop
+   * Executed based on a given Boolean condition
+   * If true, loop continues | If false, loop stops
+   * Condition can be specified
+       * ex: while (number > 100)
+   * Do while - runs one time then checks condition
+While Loop
+```
+public static void main(String[] args)
+{
+	int value = 1;
+	while (value <= 10)
+	{
+		System.out.println(value+1);
+		value++;
+	}
+	System.out.println(“Loop Completed”);
+}
+```
+Do While Loop:
+```
+public class Test {
+   public static void main(String args[]) {
+      int x = 10;
+
+
+      do {
+         System.out.print("value of x : " + x );
+         x++;
+         System.out.print("\n");
+      }while( x < 20 );
+   }
+}
+```
 * nested loops
+    * One loop inside another loop.
+    * Ex: 2 for loops
+```
+class Main {
+  public static void main(String[] args) {
+
+    int weeks = 3;
+    int days = 7;
+
+    // outer loop prints weeks
+    for (int i = 1; i <= weeks; ++i) {
+      System.out.println("Week: " + i);
+
+      // inner loop prints days
+      for (int j = 1; j <= days; ++j) {
+        System.out.println("  Day: " + j);
+      }
+    }
+  }
+}
+```
 
 ## Big O notation
-* Hash map
-* Binary Search
-* Single loop
-* Nested Loop
+* Can calculate how long it takes a loop to find “i”
+* Time complexity
+*Used instead of raw time
+*Used to help find the most efficient algorithm
+*How long it would take relative to the data input/size
+* Hash map  --> O(1)
+* Binary Search --> O(log N)
+* Single loop --> O(n)
+* Nested Loop  --> O(n^2)
 
 ## Classes
 ### Creating a Class, describe Naming Conventions
