@@ -237,6 +237,13 @@ class Main {
 
 ### Static variables, Class variables
 * static variables are local to class not to object, keep the value across the objects
+* class variables are private instance variables
+```
+private Boolean rsvp;
+private int selection;
+private String option1;
+private String option2 = "";
+```
 
 ### Static methods, Class methods
 * Static methods: one copy will be available across the objects
