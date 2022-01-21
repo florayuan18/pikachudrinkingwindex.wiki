@@ -4,7 +4,6 @@
 * changing from one data type to another data type
 * specifically for Division
  `double d = num / (double) denom;`
-
 * specifically for Truncating or Rounding
  `(int)(99.9999) → Value of 99`
 
@@ -29,7 +28,7 @@ public class Main {
 ## Concatenation
 * Concatenation: Joining two strings
 * mixed type concatenation
-> string = integer + string
+> ex. string = integer + string
 
 ## Math class
 * The class Math contains methods for performing basic numeric operations such as the elementary exponential, logarithm, square root, and trigonometric functions
@@ -146,6 +145,7 @@ for (int num = 1; num <= 10; num++)
        * ex: while (number > 100)
 * **While loop vs. Do while**
     *DO WHILE: runs one time then checks condition (checks at the end)
+**WHILE**
 ```
 public static void main(String[] args){
 	int value = 1;
@@ -156,7 +156,7 @@ public static void main(String[] args){
 	System.out.println(“Loop Completed”);
 }
 ```
-Do While Loop:
+**DO WHILE**
 ```
 public class Test {
    public static void main(String args[]) {
@@ -205,6 +205,7 @@ class Main {
 * Nested Loop  --> O(n^2)
 
 ## Classes
+
 ### Creating a Class, describe Naming Conventions
 * first letter is a capital letter
 `public class ThisIsAClass{}`
