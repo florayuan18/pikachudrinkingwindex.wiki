@@ -1,4 +1,4 @@
-# Maggie CSA VOCABULARY
+# Crystal and Maggie CSA VOCABULARY
 
 ## Casting
 * changing from one data type to another data type
@@ -347,4 +347,4 @@ class Bike2 extends Vehicle{
 
 ### Polymorphism: any of overloading, overriding, late binding
 * a task that can perform a single action in different ways
-Vehicle is base class and it has a Drive method and car, van, SUV are the child objects derived from the Vehicle; Drive method can be called on car, van, SUV this is called polymorphism
+> Vehicle is base class and it has a Drive method and car, van, SUV are the child objects derived from the Vehicle; Drive method can be called on car, van, SUV this is called polymorphism
