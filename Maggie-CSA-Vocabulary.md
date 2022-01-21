@@ -6,17 +6,40 @@
     * Example: double d = num / (double) denom;
 
 * specifically for Truncating or Rounding
+    * Casting: Assigning a variable to a specific data type
+    * Example: (int)(99.9999) → Value of 99
 
 ## Wrapper Classes
-* why wrap int, double
+ * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.\
+ * Example: ArrayList<int> myNumbers = new ArrayList<int>(); // Invalid 
+ * ArrayList<Integer> myNumbers = new ArrayList<Integer>(); // Valid
 
 ## Concatenation
-* rules on mixed type Concatenation
+* Concatenation: Joining two strings - are there any special cases
+* Example: String s="Hello"+" You";
 
 ## Math class
-* specifically Random usage
+* The class Math contains methods for performing basic numeric operations such as the elementary exponential, logarithm, square root, and trigonometric functions
+* Example: double a = Math.random(); //generates number from 0 to 1 (but not 1)
 
 ## Compound Boolean Expression
+* == equals
+* != does not equal
+* < less than
+* greater than is ">"
+* greater than or equal to is ">="
+* <= less than or equal to
+
+```
+ for (int i = 1; i < itemsSold.length; i++) {
+            sumOfItemsSold += itemsSold[i];
+
+            if(itemsSold[i] > highest)
+                highest = itemsSold[i];
+
+            if(itemsSold[i] < lowest)
+                lowest = itemsSold[i];
+```
 
 ## Truth Tables
 
