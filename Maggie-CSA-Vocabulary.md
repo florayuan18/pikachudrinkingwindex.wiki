@@ -1,13 +1,12 @@
 # Maggie CSA VOCABULARY
 
 ## Casting
+* changing from one data type to another data type
 * specifically for Division
-    * Casting: Assigning a variable to a specific data type
-    * Example: double d = num / (double) denom;
+    * Example: `double d = num / (double) denom;`
 
 * specifically for Truncating or Rounding
-    * Casting: Assigning a variable to a specific data type
-    * Example: (int)(99.9999) → Value of 99
+    * Example: `(int)(99.9999) → Value of 99`
 
 ## Wrapper Classes
  * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.\
