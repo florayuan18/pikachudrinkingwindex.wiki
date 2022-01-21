@@ -215,6 +215,17 @@ class Main {
 * Always public
 * the variable of input in a constructor is the same as the instance variables
 * has different parameters (cannot have multiple constructors with the same number of parameters)
+```
+//default constructor
+    public MaggieDinner(){
+    }
+
+    //overloaded constructor
+    public MaggieDinner(Boolean rsvp, int selection){
+        this.rsvp = rsvp;
+        this.selection = selection;
+    }
+```
 
 ### Accessor methods, relationship to getter
 * Always public
