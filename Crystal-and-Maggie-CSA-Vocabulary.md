@@ -10,6 +10,7 @@
 ## Wrapper Classes
  * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.
  * Wrapper Classes are built in object types
+ * Essentially changes any data type into an object
 > Example: Integer is a wrapper class of int
 
 ```
