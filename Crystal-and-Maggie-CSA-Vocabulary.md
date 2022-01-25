@@ -422,6 +422,6 @@ class Bike2 extends Vehicle{
 > Create: A new record was added to the table, first with the User ID then all of the corresponding data.\
 > Read: The table was filtered based off of the chosen ID.\
 > Update: Existing records are updated and new records are added if they previously did not.\
-> Delete: The records are taken out of the database.\
+> Delete: The records are taken out of the database.
 
 ![CRUD img](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/CRUF.png)
