@@ -401,7 +401,7 @@ class Bike2 extends Vehicle{
 * stands for "Application Programming Interface"
 * Defines interactions between multiple software intermediaries
 * defines the kinds of requests that can be made, how to make them, the data formats to be used, and the conventions to follow
-* Better than web scraping
+* Better than web scraping\
 [API Guide](https://padlet.com/jmortensen7/rest)
 
 ### REST
