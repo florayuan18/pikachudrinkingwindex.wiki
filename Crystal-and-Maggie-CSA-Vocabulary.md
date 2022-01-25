@@ -29,7 +29,11 @@ public class Main {
 ## Concatenation
 * Concatenation: Joining two strings
 * mixed type concatenation
-> ex. string = integer + string
+```
+String firstName = "Peter";
+String lastName = "Cao"
+System.out.println(firstName + lastName);
+```
 
 ## Math class
 * The class Math contains methods for performing basic numeric operations such as the elementary exponential, logarithm, square root, and trigonometric functions
