@@ -103,12 +103,15 @@ public static void main(String[] args) {
 ```
 
 ## Comparing
-* equals == 
-* does not equal !=
-* less than < 
-* greater than >
-* greater than or equal to >=
-* less than or equal to <= 
+| Symbol  | Meaning |
+| ------------- | ------------- |
+| ==  | Equals  |
+| != | Does not Equal  |
+| < | Less than  |
+| > | Greater than  |
+| <= | Less than or equal to|
+| >= | Greater than or equal to|
+
 ### Comparing Numbers
 * Primitive variables compared using ==, also known as the equality operator, should be compatible between argument types
 ### Comparing Strings
