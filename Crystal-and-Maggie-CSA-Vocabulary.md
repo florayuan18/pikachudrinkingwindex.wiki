@@ -8,8 +8,9 @@
  `(int)(99.9999) → Value of 99`
 
 ## Wrapper Classes
- * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.\
-> Example: Integer is a wrapper class of int\
+ * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.
+ * Wrapper Classes are built in object types
+> Example: Integer is a wrapper class of int
 
 ```
 ArrayList<Integer> myNumbers = new ArrayList<Integer>(); // Valid
