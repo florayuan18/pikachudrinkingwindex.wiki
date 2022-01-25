@@ -115,9 +115,20 @@ public static void main(String[] args) {
 ### Comparing Numbers
 * Primitive variables compared using ==, also known as the equality operator, should be compatible between argument types
 ### Comparing Strings
-* By Using equals() Method
-* By Using == Operator
-* By compareTo() Method
+```
+String a = "apple";
+String b = "Bob is a high school student who likes apples";
+String c = "apple";
+
+a.equals("apple"); // This returns "true"
+a.equals(c); // This returns "true"
+b.equals(a); // This returns "false"
+
+a.compareTo(c); // This returns 0
+b.compareTo(a); // This returns a negative number (capital B comes before a)
+a.compareTo("appl"); // This returns a positive number ("appl" is shorter)
+```
+
 ### Comparing Objects
 * both are derived from the same class and have the same values
 
