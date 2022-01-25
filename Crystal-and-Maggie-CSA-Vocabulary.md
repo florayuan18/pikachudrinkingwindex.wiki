@@ -4,7 +4,7 @@
 * changing from one data type to another data type
 * specifically for Division
  `double d = num / (double) denom;`
-* specifically for Truncating or Rounding
+* specifically for Truncating (Essentially cuts off number)
  `(int)(99.9999) → Value of 99`
 
 ## Wrapper Classes
