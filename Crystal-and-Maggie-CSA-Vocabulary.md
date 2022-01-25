@@ -106,8 +106,8 @@ public static void main(String[] args) {
 * == equals
 * != does not equal
 * < less than
-* greater than is ">"
-* greater than or equal to is ">="
+* > greater than
+* >= greater than or equal to
 * <= less than or equal to
 ### Comparing Numbers
 * Primitive variables compared using ==, also known as the equality operator, should be compatible between argument types
