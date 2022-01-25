@@ -165,7 +165,8 @@ for (int num = 1; num <= 10; num++)
        * ex: while (number > 100)
 * **While loop vs. Do while**
     *DO WHILE: runs one time then checks condition (checks at the end)
-**WHILE**
+
+**While EXAMPLE**
 ```
 public static void main(String[] args){
 	int value = 1;
@@ -176,7 +177,7 @@ public static void main(String[] args){
 	System.out.println(“Loop Completed”);
 }
 ```
-**DO WHILE**
+**Do While EXAMPLE**
 ```
 public class Test {
    public static void main(String args[]) {
@@ -392,3 +393,33 @@ class Bike2 extends Vehicle{
 ### Polymorphism: any of overloading, overriding, late binding
 * a task that can perform a single action in different ways
 > Vehicle is base class and it has a Drive method and car, van, SUV are the child objects derived from the Vehicle; Drive method can be called on car, van, SUV this is called polymorphism
+
+
+## PBL Vocabulary
+
+### Web API
+* stands for "Application Programming Interface"
+* Defines interactions between multiple software intermediaries
+* defines the kinds of requests that can be made, how to make them, the data formats to be used, and the conventions to follow
+* Better than web scraping
+[API Guide](https://padlet.com/jmortensen7/rest)
+
+### REST
+* stand for "Representational State Transfer"
+* also known as RESTful APIs
+
+### FETCH
+
+### Async
+
+### Request
+
+### Response
+
+### CRUD
+* Create, Read, Update, Delete
+> Example of CRUD Model
+> Create: A new record was added to the table, first with the User ID then all of the corresponding data. 
+> Read: The table was filtered based off of the chosen ID.
+> Update: Existing records are updated and new records are added if they previously did not.
+> Delete: The records are taken out of the database.
