@@ -82,9 +82,9 @@ if (score < 0 || score > 100)`
 ```
 
 ## De Morgan's Law
-* Not (A and B) is the same as Not A or Not B.
-* Not (A or B) is the same as Not A and Not B.
-* || is "or" and && is and. 
+* !(A and B) is the same as Not A or Not B.
+* !(A or B) is the same as Not A and Not B.
+* || is "or" and && is "and". 
 > For ||, either statement has to be true in order for the boolean to be true, and for && both statements have to be true in order for the boolean to be true.
 ```
 public static void main(String[] args) {
