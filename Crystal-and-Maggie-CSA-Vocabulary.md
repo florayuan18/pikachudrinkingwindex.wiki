@@ -191,9 +191,11 @@ public class Test {
      }
 }
 ```
+
 ### nested loops
     * One loop inside another loop (nested loops)
     * Ex: 2 for loops
+
 ```
 class Main {
   public static void main(String[] args) {
