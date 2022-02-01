@@ -3,19 +3,18 @@
 ### Controller Code
 [PersonSqlMvcController.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/PersonSqlMvcController.java)
 
-### Frontend Code
-[aboutmaggie.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/AboutUs/aboutmaggie.html)
+### Frontend
+Code: [aboutmaggie.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/AboutUs/aboutmaggie.html)
+Runtime Link: 
 
 ## FRQ #2
 **Light Sequence**\
 Backend: [MaggieLightSequence.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieLightSequence.java)\
-Frontend: http://localhost:8080/AboutUs/aboutmaggie\
 NOTES: I learned how to use the "substring" method and was a good learning experience for me, knowing I can change the instance variable in different methods of the class.
 
 ## FRQ #3
 **Dinner**\
 Backend: [MaggieDinner.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieDinner.java)\
-Frontend: http://localhost:8080/AboutUs/aboutmaggie\
 NOTES: I learned how to use the switch method as an alternative to multiple "if" statements.
 
 ## FRQ #4
