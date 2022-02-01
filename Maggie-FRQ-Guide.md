@@ -5,7 +5,7 @@
 
 ### Frontend
 Code: [aboutmaggie.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/AboutUs/aboutmaggie.html)
-Runtime Link: 
+Runtime Link: [umbrellabox.cf/AboutUs/aboutmaggie](umbrellabox.cf/AboutUs/aboutmaggie)
 
 ## FRQ #2
 **Light Sequence**\
@@ -20,24 +20,22 @@ NOTES: I learned how to use the switch method as an alternative to multiple "if"
 ## FRQ #4
 **Longest Streak**\
 Backend: [MaggieLongestStreak.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieLongestStreak.java)\
-Frontend: http://localhost:8080/AboutUs/aboutmaggie
-NOTES: I learned about how to use the "for" loop and "if" statements in a practical setting. I noticed the usage of the integer variable i is common in a loop and i++ increases to the next item in a string/array/list.
+NOTES: I learned about how to use the "for" loop and "if" statements in a practical setting. I noticed the usage of the integer variable "i" is common in a loop and i++ increases to the next item in a string/array/list.
 
 ## FRQ #5
-**Password Generator**\
-Backend: [MaggiePasswordGenerator.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePasswordGenerator.java)\
-Frontend: http://localhost:8080/AboutUs/aboutmaggie\
-NOTES: I learned how to use the "random" java library and how to use static variables in a class.
+**Password Generator** and **Invitation**\
+
+Backend: [MaggiePasswordGenerator.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePasswordGenerator.java) and [MaggieInvitation.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieInvitation.java)\
+NOTES: For the password generator, I learned how to use the "random" java library and how to use static variables in a class. For the invitation, it was good practice for me when writing java classes.
 
 ## FRQ #6
 **Payroll**\
-Frontend: http://localhost:8080/AboutUs/aboutmaggie\
+Backend: [MaggiePayroll.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePayroll.java)
 NOTES: There is no input currently but it is running without error. I learned how to iterate through an array using "for" loops.
 
 ## FRQ #7
 **Username**\
-Frontend: [MaggieUsername.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieUsername.java)\
-Frontend: http://localhost:8080/AboutUs/aboutmaggie\
+Backend: [MaggieUsername.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieUsername.java)\
 NOTES: Input is currently not working but it is running without error. I learned how to use an arraylist in a class and how to pass lists as parameters in java methods.
 
 ## FRQ #8
