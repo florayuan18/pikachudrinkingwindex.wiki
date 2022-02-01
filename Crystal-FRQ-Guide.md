@@ -6,7 +6,7 @@
 
 # FRQ 4
 * [Streak](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalLength.java)
-* [Dice Game]
+* [Dice Game](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalDiceGame.java)
 
 # FRQ 5
 * [Invitation](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalInvitation.java)
