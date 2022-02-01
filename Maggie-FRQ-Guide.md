@@ -4,7 +4,7 @@
 [PersonSqlMvcController.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/PersonSqlMvcController.java)
 
 ### Frontend
-Code: [aboutmaggie.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/AboutUs/aboutmaggie.html)
+Code: [aboutmaggie.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/AboutUs/aboutmaggie.html)\
 Runtime Link: [umbrellabox.cf/AboutUs/aboutmaggie](umbrellabox.cf/AboutUs/aboutmaggie)
 
 ## FRQ #2
