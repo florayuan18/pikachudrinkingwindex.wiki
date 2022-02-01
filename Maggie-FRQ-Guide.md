@@ -1,5 +1,11 @@
 # Maggie FRQ Guide
 
+### Controller Code
+https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/PersonSqlMvcController.java
+
+### Frontend Code
+https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/AboutUs/aboutmaggie.html
+
 ## FRQ #2
 Light Sequence
 Backend: https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieLongestStreak.java
