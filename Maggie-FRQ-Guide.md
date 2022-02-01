@@ -24,7 +24,6 @@ NOTES: I learned about how to use the "for" loop and "if" statements in a practi
 
 ## FRQ #5
 **Password Generator** and **Invitation**\
-
 Backend: [MaggiePasswordGenerator.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePasswordGenerator.java) and [MaggieInvitation.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieInvitation.java)\
 NOTES: For the password generator, I learned how to use the "random" java library and how to use static variables in a class. For the invitation, it was good practice for me when writing java classes.
 
