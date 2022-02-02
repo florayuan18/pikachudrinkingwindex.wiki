@@ -11,7 +11,7 @@
  * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.
  * Wrapper Classes are built in object types
  * Essentially changes any data type into an object
-| Primitive Data Type | Wrapper Data Types |
+| Primitive Data Type  | Wrapper Data Types  |
 | ------------- | ------------- |
 | boolean  | Boolean  |
 | char | Character  |
