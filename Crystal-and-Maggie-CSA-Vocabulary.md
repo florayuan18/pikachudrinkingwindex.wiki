@@ -296,6 +296,7 @@ class Main {
 ### Static variables, Class variables
 * static variables are local to class not to object, keep the value across the objects
 * class variables are private instance variables
+* Each instance of a class object “has-a” private instance variable
 ```
 private Boolean rsvp;
 private int selection;
@@ -305,8 +306,13 @@ private String option2 = "";
 [Code example with class variables](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieDinner.java)
 
 ### Static methods, Class methods
-* Static methods: one copy will be available across the objects
+* Static methods: one copy will be available across the objects, belongs to the class rather than the instance of the class
 `class.staticmethod()`
+```
+public static MethodName(){
+   
+}
+```
 
 ### this Keyword
 * refers to the class itself
