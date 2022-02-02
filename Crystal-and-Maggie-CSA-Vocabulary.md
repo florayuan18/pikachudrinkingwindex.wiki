@@ -176,9 +176,9 @@ for (int num = 1; num <= 10; num++)
 * Executed based on a given Boolean condition
 * If true, loop continues | If false, loop stops
 * Condition can be specified
-       * ex: while (number > 100)
+    * ex: while (number > 100)
 * **While loop vs. Do while**
-    *DO WHILE: runs one time then checks condition (checks at the end)
+    * DO WHILE: runs one time then checks condition (checks at the end)
 
 **While EXAMPLE**
 ```
