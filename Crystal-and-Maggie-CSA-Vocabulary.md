@@ -11,10 +11,14 @@
  * Wrapper classes provide a way to use primitive data types (int, boolean, etc..) as objects.
  * Wrapper Classes are built in object types
  * Essentially changes any data type into an object
-> Example: Integer is a wrapper class of int
+| Primitive Data Type | Wrapper Data Types |
+| ------------- | ------------- |
+| boolean  | Boolean  |
+| char | Character  |
+| double | Double  |
+| integer | Integer  |
 
 ```
-ArrayList<Integer> myNumbers = new ArrayList<Integer>(); // Valid
 public class Main {
   public static void main(String[] args) {
     Integer myInt = 5;
@@ -26,6 +30,7 @@ public class Main {
   }
 }
 ```
+> Example: Integer is a wrapper class of int
 
 ## Concatenation
 * Concatenation: Joining two strings
