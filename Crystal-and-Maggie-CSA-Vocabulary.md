@@ -44,7 +44,13 @@ System.out.println(firstName + lastName);
 
 ## Math class
 * The class Math contains methods for performing basic numeric operations such as the elementary exponential, logarithm, square root, and trigonometric functions
-* random is a math class method
+* examples of math class methods:
+   * Math.random()
+      * returns a random number between 0.0 (inclusive), and 1.0 (exclusive) 
+   * Math.max(x, y)
+   * Math.min(x, y)
+   * Math.sqrt(x)
+   * Math.abs(x)
 ```
    for (int i =0; i < playerA.length; i++) {
             System.out.println("Roll the die for round " + round++);
