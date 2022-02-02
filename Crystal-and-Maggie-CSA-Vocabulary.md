@@ -124,6 +124,7 @@ public static void main(String[] args) {
 | > | Greater than  |
 | <= | Less than or equal to|
 | >= | Greater than or equal to|
+> = is for variable assignments
 
 ### Comparing Numbers
 * Primitive variables compared using ==, also known as the equality operator, should be compatible between argument types
