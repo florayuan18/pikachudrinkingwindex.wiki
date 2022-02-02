@@ -1,7 +1,7 @@
 # FRQ 2
 [Light Sequence](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalLightSequence.java)
 
-Key Points
+## Key Points
 
 
 # FRQ 3
