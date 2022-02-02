@@ -92,6 +92,7 @@ if (score < 0 || score > 100)`
  	}
    }
 ```
+> This method will print "No, you can't go out" because the boolean expression is false.
 
 ## De Morgan's Law
 * !(A and B) is the same as Not A or Not B.
