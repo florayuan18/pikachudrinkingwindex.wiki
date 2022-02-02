@@ -253,6 +253,14 @@ class Main {
 * Always public
 * the variable of input in a constructor is the same as the instance variables
 * has different parameters (cannot have multiple constructors with the same number of parameters)
+* types of constructors:
+   * default constructor
+      * Has no parameters
+      * For strings, parenthesis are empty
+      * For numbers, set to 0
+      * For boolean types, set to null
+   * overloaded constructors
+      * had different parameters
 ```
 //default constructor
     public MaggieDinner(){
@@ -294,6 +302,7 @@ private int selection;
 private String option1;
 private String option2 = "";
 ```
+[Code example with class variables](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieDinner.java)
 
 ### Static methods, Class methods
 * Static methods: one copy will be available across the objects
@@ -302,6 +311,13 @@ private String option2 = "";
 ### this Keyword
 * refers to the class itself
 * don't do `name = "name"` but do `this.name = name`
+```
+//overloaded constructor
+    public MaggieDinner(Boolean rsvp, int selection){
+        this.rsvp = rsvp;
+        this.selection = selection;
+    }
+```
 
 ### main method, tester methods
 * entry point of execution
@@ -323,9 +339,10 @@ public class Animal{
 public class Dog extends Animal{
 }
 ```
+
 ### Subclass constructor, super Keyword
 * Superclasses has common attributes and methods of subclasses which they can call upon without repeating code and/or modify
-* Subclasses extends superclasses, has an “”is-a” relationship
+* Subclasses extends superclasses, has an “is-a” relationship
 * Super keyword can be used to call superclass’s constructor and methods
 * Constructors aren’t inherited, so if not explicitly written, java inserts super() in subclass constructor
 * Subclasses can override methods inherited from superclass
