@@ -29,7 +29,7 @@ NOTES: For the password generator, I learned how to use the "random" java librar
 
 ## FRQ #6
 **Payroll**\
-Backend: [MaggiePayroll.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePayroll.java)
+Backend: [MaggiePayroll.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePayroll.java)\
 NOTES: There is no input currently but it is running without error. I learned how to iterate through an array using "for" loops.
 
 ## FRQ #7
