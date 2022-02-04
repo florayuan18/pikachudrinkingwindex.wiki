@@ -42,7 +42,7 @@ NOTES: Input is currently not working but it is running without error. I learned
 NOTES: in-progress
 
 ## FRQ #9
-**Username**\
+**Book**\
 Backend: [MaggieBook.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBook.java), [MaggiePictureBook.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBook.java), [MaggieBookListing.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBookListing.java)\
 NOTES: There is no input for this FRQ. I learned how to use the super keyword in a practical setting. I also learned how to make a Java object as an instance variable in another class. This was useful when calling the methods from the other class.
 
