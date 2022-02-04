@@ -30,7 +30,7 @@ NOTES: For the password generator, I learned how to use the "random" java librar
 ## FRQ #6
 **Payroll**\
 Backend: [MaggiePayroll.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePayroll.java)\
-NOTES: There is no input currently but it is running without error. I learned how to iterate through an array using "for" loops.
+NOTES: There is no input for this FRQ. I learned how to iterate through an array using "for" loops.
 
 ## FRQ #7
 **Username**\
@@ -40,3 +40,9 @@ NOTES: Input is currently not working but it is running without error. I learned
 ## FRQ #8
 **Experimental Farm**\
 NOTES: in-progress
+
+## FRQ #9
+**Username**\
+Backend: [MaggieBook.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBook.java), [MaggiePictureBook.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBook.java), [MaggieBookListing.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBookListing.java)\
+NOTES: There is no input for this FRQ. I learned how to use the super keyword in a practical setting. I also learned how to make a Java object as an instance variable in another class. This was useful when calling the methods from the other class.
+
