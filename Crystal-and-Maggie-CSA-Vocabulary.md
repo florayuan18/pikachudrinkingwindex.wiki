@@ -363,6 +363,7 @@ protected void init() {
        }
    }
 ```
+[Code example with subclass](https://github.com/rkwreck/team_giraffe_website/blob/master/src/main/java/com/example/sping_portfolio/controllers/geometricModel/GeoStream.java)
 ### Overloading a method
 * same name different parameters
 ```
