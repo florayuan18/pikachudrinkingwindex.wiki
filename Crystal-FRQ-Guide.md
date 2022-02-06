@@ -33,6 +33,21 @@
 ## Key Points
 
 # FRQ 7
+[Username](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalUser.java)
 
+## Key Points
 
 # FRQ 8
+[Plot](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalPlotMain.java)
+
+## Key Points
+
+# FRQ 9
+[Book](https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/FRQ_9)
+
+## Key Points
+
+# FRQ 10
+[GCF and Reducing Fraction](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalNumberSystem.java)
+
+## Key Points
