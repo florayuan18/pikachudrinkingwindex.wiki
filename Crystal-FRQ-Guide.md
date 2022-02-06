@@ -178,18 +178,103 @@ public class CrystalInvitation {
 [Username](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalUser.java)
 
 ## Key Points
+* ArrayLists
+```
+    private ArrayList<String> possibleNames;
+```
+* Searching
+```
+    public void setAvailableUserNames(String[] usedNames) {
+        for (int i = possibleNames.size() - 1; i >= 0; i--) {
+            if (isUsed(possibleNames.get(i), usedNames))
+            {
+                possibleNames.remove(i);
+            }
+        }
+    }
+```
 
 # FRQ 8
 [Plot](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalPlotMain.java)
 
 ## Key Points
+* 2D Arrays
+```
+       CrystalPlot p1 = new CrystalPlot("corn",20);
+        CrystalPlot p2 = new CrystalPlot("corn",30);
+        CrystalPlot p3 = new CrystalPlot("peas",10);
+        CrystalPlot p4 = new CrystalPlot("peas",30);
+        CrystalPlot p5 = new CrystalPlot("corn",40);
+        CrystalPlot p6 = new CrystalPlot("corn",62);
+        CrystalPlot p7 = new CrystalPlot("wheat",10);
+        CrystalPlot p8 = new CrystalPlot("corn",50);
+        CrystalPlot p9 = new CrystalPlot("rice",30);
+        CrystalPlot p10 = new CrystalPlot("corn",55);
+        CrystalPlot p11 = new CrystalPlot("corn",30);
+        CrystalPlot p12 = new CrystalPlot("peas",30);
+        CrystalPlot[][] plots = {{p1,p2,p3},
+                {p4,p5,p6},
+                {p7,p8,p9},
+                {p10,p11,p12}};
+```
 
 # FRQ 9
 [Book](https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/FRQ_9)
 
 ## Key Points
+* Super Keyword
+```
+    public void printBookInfo(){
+        System.out.println(super.getTitle() + ", written by " + super.getAuthor() + " and illustrated by " + illustrator);
+    }
+```
+* Inheritance
+```
+public class CrystalPictureBook extends CrystalBook {
+```
+* toString Method
+```
+    public String toString(){
+      String thestring = name + " the " + species + " is a " + food;
+      return thestring;
+```
 
 # FRQ 10
 [GCF and Reducing Fraction](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalNumberSystem.java)
 
 ## Key Points
+* Recursion
+```
+     if (a < b){
+        large = b;
+        small = a;
+      }
+      else {
+        large = a;
+        small = b;
+      }
+```
+* Searching
+```
+     if (a < b){
+        large = b;
+        small = a;
+      }
+      else {
+        large = a;
+        small = b;
+      }
+
+      if (large % small == 0) {
+        gcf = b;
+        return gcf;
+        
+      }
+      else {
+        while (large % small != 0) {
+          gcf = large % small;
+          large = small;
+          small = gcf;
+        }
+        return gcf;
+```
