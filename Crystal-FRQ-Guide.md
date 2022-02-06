@@ -2,12 +2,44 @@
 [Light Sequence](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalLightSequence.java)
 
 ## Key Points
-
+* Objects
+* Wrapper Classes 
+```
+    private Double distance;
+```
+* Void Methods
+```
+    public void display()
+    {
+        System.out.println(seq);
+    }
+```
+* Establishing Parameters
+```
+  public Double distCalc(int xDist, int yDist)
+    {
+        distance = (Double) Math.sqrt(Math.pow(xDist, 2) + Math.pow(yDist, 2));
+        return(distance);
+    }
+```
 
 # FRQ 3
 [Dinner](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalDinner.java)
 
 ## Key Points
+* Boolean Expressions
+```
+   public CrystalDinner(Boolean rsvp, int selection){
+        this.rsvp = rsvp;
+        this.selection = selection;
+    }
+```
+* if-else Statements
+```
+```
+* Switch Statements
+```
+```
 
 # FRQ 4
 [Streak](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/CrystalFRQ/CrystalLength.java)
