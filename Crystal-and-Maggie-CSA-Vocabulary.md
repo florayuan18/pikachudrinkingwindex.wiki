@@ -396,6 +396,13 @@ class Bike2 extends Vehicle{
 * cannot be instantiated
 * it can be used only as a parent class
 * cannot create objects
+```
+//cannot be instantiated 
+abstract void classAbstract (){
+	abstract void message (){
+	{
+} 
+```
 
 ### Object superclass methods: toString(), compare(), clone()
 * when you compare two objects, you implement the methods of toString();
