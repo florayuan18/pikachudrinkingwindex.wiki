@@ -449,12 +449,13 @@ class Bike2 extends Vehicle{
 * also known as RESTful APIs
 
 ### FETCH
-
-### Async
+Send network requests to the server and load new information whenever it’s needed (used in Web API to get the data from the HTTP)
 
 ### Request
+Requests a data from the API (usually in the form JSON and needs to be converted to text)
 
 ### Response
+Refers to the data sent back from the API.
 
 ### CRUD
 * Create, Read, Update, Delete
