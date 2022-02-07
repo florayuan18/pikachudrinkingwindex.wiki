@@ -18,8 +18,8 @@ Backend: [MaggieDinner.java](https://github.com/florayuan18/pikachudrinkingwinde
 NOTES: I learned how to use the switch method as an alternative to multiple "if" statements.
 
 ## FRQ #4
-**Longest Streak**\
-Backend: [MaggieLongestStreak.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieLongestStreak.java)\
+**Longest Streak** and **Coingame**\
+Backend: [MaggieLongestStreak.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieLongestStreak.java) and [MaggieCoinGame.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieCoinGame.java)\
 NOTES: I learned about how to use the "for" loop and "if" statements in a practical setting. I noticed the usage of the integer variable "i" is common in a loop and i++ increases to the next item in a string/array/list.
 
 ## FRQ #5
@@ -28,21 +28,26 @@ Backend: [MaggiePasswordGenerator.java](https://github.com/florayuan18/pikachudr
 NOTES: For the password generator, I learned how to use the "random" java library and how to use static variables in a class. For the invitation, it was good practice for me when writing java classes.
 
 ## FRQ #6
-**Payroll**\
-Backend: [MaggiePayroll.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePayroll.java)\
+**Payroll** and **For Loop**\
+Backend: [MaggiePayroll.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePayroll.java) and [MaggieForLoop.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieForLoop.java)\
 NOTES: There is no input for this FRQ. I learned how to iterate through an array using "for" loops.
 
 ## FRQ #7
 **Username**\
 Backend: [MaggieUsername.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieUsername.java)\
-NOTES: Input is currently not working but it is running without error. I learned how to use an arraylist in a class and how to pass lists as parameters in java methods.
+NOTES: I learned how to use an arraylist in a class and how to pass lists as parameters in java methods.
 
 ## FRQ #8
 **Experimental Farm**\
+Backend: [MaggieExperimentalFarm.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieExperimentalFarm.java)
 NOTES: in-progress
 
 ## FRQ #9
 **Book**\
-Backend: [MaggieBook.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBook.java), [MaggiePictureBook.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBook.java), [MaggieBookListing.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBookListing.java)\
+Backend: [MaggieBook.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBook.java), [MaggiePictureBook.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggiePictureBook.java), [MaggieBookListing.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieBookListing.java)\
 NOTES: There is no input for this FRQ. I learned how to use the super keyword in a practical setting. I also learned how to make a Java object as an instance variable in another class. This was useful when calling the methods from the other class.
 
+## FRQ #10
+**Number System**\
+Backend: [MaggieNumberSystem.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieNumberSystem.java)\
+NOTES: I learned to call functions within another function and calculate GCF and simplify fractions in java code.
