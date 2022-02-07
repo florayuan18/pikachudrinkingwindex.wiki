@@ -39,8 +39,8 @@ NOTES: I learned how to use an arraylist in a class and how to pass lists as par
 
 ## FRQ #8
 **Experimental Farm**\
-Backend: [MaggieExperimentalFarm.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieExperimentalFarm.java)
-NOTES: in-progress
+Backend: [MaggieExperimentalFarm.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/MaggieFRQ/MaggieExperimentalFarm.java)\
+NOTES: I learned how to use 2D arrays and to get the highest yield in an array of crops.
 
 ## FRQ #9
 **Book**\
