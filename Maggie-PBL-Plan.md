@@ -8,6 +8,8 @@ Key Features:
 * cards that show up at the bottom of the page pertaining to the genre
 * using javascript scroll reveal for the cards display
 
+![CARDS IMAGE](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/cards.png)
+
 ### Google Search Function
 Inspired by the tech talk, add the frontend and the backend for searching for any keyword on the site using the google search Javascript function.
 
