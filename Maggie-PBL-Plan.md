@@ -7,6 +7,7 @@ Key Features:
 * buttons for each genre
 * cards that show up at the bottom of the page pertaining to the genre
 * using javascript scroll reveal for the cards display
+* worked with web designer to design frontend (html for "recommendations" page)
 
 ![CARDS IMAGE](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/cards.png)
 
