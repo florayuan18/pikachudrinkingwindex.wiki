@@ -1,7 +1,7 @@
 # Maggie PBL Plan
 
 ### Recommendations Page
-I plan on creating a recommendations page than sorts through an API of videogames by genre. This way, the user can go through and see the games they are interested in without having to look through the entire set of games from the API.\
+I plan on creating a recommendations page than sorts through an API of videogames by genre. This way, the user can go through and see the games they are interested in without having to look through the entire set of games from the API.
 
 Key Features:
 * buttons for each genre
