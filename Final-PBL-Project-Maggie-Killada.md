@@ -10,10 +10,27 @@ however, some pages have a 500 error only on raspberry pi, not on in intelliJ
 
 ### Recommendations Page
 The recommendations page gives video games at the bottom of the page that corresponds to the genre that you choose.
+FRONTEND CODE: [recommendations.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/recommendations.html)\
+BACKEND CODE: [recommendations.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/Recommendations.java)\
 * I worked on the "recommendations" page controller which involved usage of an API
 * I added frontend button code for the "onclick" tag
+`<div class="bodytext submit" onclick='searchform.search.value="action"; searchform.submit();'>Action</div>`
 * I learned a bit of Javascript to create a search function
+```
+<script language="JavaScript">
+    function buttonClick(str){
+        alert(str);
+        this.form.search.value = str;
+        this.form.submit();
+    }
+    </script>
+```
 * I used an invisible search form for the genres in the frontend
+```
+<form action="/recommendations" name="searchform">
+    <input type="hidden" name="search">
+</form>
+```
 
 ![BUTTONS IMAGE](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/buttons.png)
 
