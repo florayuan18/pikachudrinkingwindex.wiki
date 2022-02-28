@@ -36,3 +36,9 @@ Technical [Brainstorm](https://docs.google.com/document/d/1LYjTZ1j-ZUPGPqn2R9at4
 
 # Final Result
 [YouTube Video](https://youtu.be/Vvj3JeTlYEE)
+
+
+# Async API
+
+Async API will allow you to preload data
+This Async Api allows users to see how relevant a certain game is such as League of Legends .
