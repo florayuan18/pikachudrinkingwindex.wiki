@@ -11,7 +11,7 @@
 
 **TECHNICALS:**
 * I worked on the "recommendations" page controller which involved usage of an API
-* I added frontend button code for the "onclick" tag
+* I added frontend button code for the "onclick" tag\
 `<div class="bodytext submit" onclick='searchform.search.value="action"; searchform.submit();'>Action</div>`
 * I learned a bit of Javascript to create a search function
 ```
