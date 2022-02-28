@@ -40,8 +40,8 @@ Technical [Brainstorm](https://docs.google.com/document/d/1LYjTZ1j-ZUPGPqn2R9at4
 
 # Async API
 
-Async API will allow you to preload data.
-
-This Async Api allows users to see how relevant a certain game is such as League of Legends .
+- Async API will allow you to preload data and que 
+- This Async Api allows users to see how relevant a certain game is such as League of Legends. 
+-
 https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/TopTwitchAPI.html
 https://github.com/florayuan18/pikachudrinkingwindex/blob/20240adc7a1e516f51842b3e36cf0e5b0662b0cc/src/main/resources/templates/TopTwitchAPI.html#L1-L227
