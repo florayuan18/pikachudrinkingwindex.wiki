@@ -21,11 +21,11 @@ Technical [Brainstorm](https://docs.google.com/document/d/1LYjTZ1j-ZUPGPqn2R9at4
 * Cards on the search page & my collection page
 * Option to add a game from the search page to “my collection”
 
-Search Page Design Ideas
+# Search Page Design Ideas
 - use api to take input to search
 - have some sort of filter to filter results (ie. filter by rating)
 
-Possible Game Card Design
+# Possible Game Card Design
 ![image](https://user-images.githubusercontent.com/89477526/155929847-837c81a4-c6eb-451a-98fe-d443d3b70868.png)
 
 
