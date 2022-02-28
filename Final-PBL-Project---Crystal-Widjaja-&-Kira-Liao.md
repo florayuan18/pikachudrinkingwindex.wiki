@@ -27,3 +27,9 @@
 ## Final Week
 * Front End
 * Finishing touches
+
+### Code Breakdown
+- Each question represented by an object of the Voiceline class
+- Contains subclasses for each character
+- Inherits two incorrect answers, has unique voice line for each subclass
+- Objects are put into an arraylist then converted to JSON for use in javascript
