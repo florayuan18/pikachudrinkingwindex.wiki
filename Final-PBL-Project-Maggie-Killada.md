@@ -5,11 +5,11 @@
 [Team Video Link](https://drive.google.com/file/d/1NaxuYe_R_W6zmAdce7fyq8J4agCVdpsB/view?usp=sharing)
 
 ### Recommendations Page
-**PURPOSE:** The recommendations page gives video games at the bottom of the page that corresponds to the genre that you choose.\
-**FRONTEND CODE:** [recommendations.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/recommendations.html)\
-**BACKEND CODE:** [recommendations.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/Recommendations.java)
+**Purpose:** The recommendations page gives video games at the bottom of the page that corresponds to the genre that you choose.\
+**Frontend Code:** [recommendations.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/recommendations.html)\
+**Backend Code:** [recommendations.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/Recommendations.java)
 
-**TECHNICALS:**
+**Technicals:**
 * I worked on the "recommendations" page controller which involved usage of an API
 * I added frontend button code for the "onclick" tag\
 `<div class="bodytext submit" onclick='searchform.search.value="action"; searchform.submit();'>Action</div>`
@@ -41,7 +41,7 @@ however, some pages have a 500 error only on raspberry pi, not on in intelliJ
 ### Recommendations Page
 I plan on creating a recommendations page than sorts through an API of videogames by genre. This way, the user can go through and see the games they are interested in without having to look through the entire set of games from the API.
 
-Key Features:
+**Key Features:**
 * buttons for each genre
 * cards that show up at the bottom of the page pertaining to the genre
 * using Javascript Scroll Reveal for the cards display
