@@ -1,3 +1,4 @@
+![](https://i.redd.it/axdvmy184z281.jpg)
 ## [Wireframe](https://docs.google.com/presentation/d/1bv--S9_jOwYo-GynX0uEnSAN2nPqQGaUkrtaWwmMdtM/edit?usp=sharing)
 ## 13 Key Ideas:
 1. Video Game api
@@ -25,7 +26,10 @@ We all like video games and we want a way to look for new games to play. To do t
 ### Alternate theme
 - Neon blue to neon red
 
-![](https://i.redd.it/axdvmy184z281.jpg)
+![image](https://user-images.githubusercontent.com/70781122/156030926-90d5e7e5-832e-48cf-b889-544a896412ef.png)
+![image](https://user-images.githubusercontent.com/70781122/156030987-fc8898d6-3c0b-467a-9084-555337c1c3e8.png)
+
+
 ### Nav Bar:
 * Home: scroll transitions, banner with name (WindexGames), adorable logo, very short description of features
 * Search page: Game API - search function, filter by category, cards, spotlight
