@@ -4,10 +4,6 @@
 [Individual Video Link](https://www.loom.com/share/ad210483b3964a0fb52c35517bf4ffd7)\
 [Team Video Link](https://drive.google.com/file/d/1NaxuYe_R_W6zmAdce7fyq8J4agCVdpsB/view?usp=sharing)
 
-### Deployment
-Site is deployed and updated on umbrellabox.cf
-however, some pages have a 500 error only on raspberry pi, not on in intelliJ
-
 ### Recommendations Page
 **PURPOSE:** The recommendations page gives video games at the bottom of the page that corresponds to the genre that you choose.\
 **FRONTEND CODE:** [recommendations.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/recommendations.html)\
@@ -35,6 +31,10 @@ however, some pages have a 500 error only on raspberry pi, not on in intelliJ
 ```
 
 ![BUTTONS IMAGE](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/buttons.png)
+
+### Deployment
+Site is deployed and updated on umbrellabox.cf
+however, some pages have a 500 error only on raspberry pi, not on in intelliJ
 
 ## Maggie PBL Plan
 
