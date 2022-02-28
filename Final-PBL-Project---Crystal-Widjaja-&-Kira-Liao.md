@@ -1,7 +1,7 @@
 # Quiz Plan
-[Html Code](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/quiz.html)
+[Html Code |](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/quiz.html)
 [Controller Code](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/QuizCTRL.java)
-[Java Code](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/Quiz.java)
+[Java Code |](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/Quiz.java)
 
 * Consists of questions with voice lines
 * Users are asked to identify which character the voice line is from
