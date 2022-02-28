@@ -32,4 +32,4 @@ Technical [Brainstorm](https://docs.google.com/document/d/1LYjTZ1j-ZUPGPqn2R9at4
 #Usage
 - will allow the user to search the for a certain video games.
 - filters will help the user identify the game they want using stats.
--
+- Game card design will hopefully make window shopping for games possible
