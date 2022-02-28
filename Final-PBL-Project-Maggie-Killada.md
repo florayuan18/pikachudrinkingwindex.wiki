@@ -2,7 +2,7 @@
 
 ## Maggie PBL Implementation
 [Individual Video Link](https://www.loom.com/share/ad210483b3964a0fb52c35517bf4ffd7)\
-[Team Video Link](https://www.loom.com/share/ad210483b3964a0fb52c35517bf4ffd7)
+[Team Video Link](https://drive.google.com/file/d/1NaxuYe_R_W6zmAdce7fyq8J4agCVdpsB/view?usp=sharing)
 
 ### Deployment
 Site is deployed and updated on umbrellabox.cf
