@@ -6,7 +6,7 @@
 
 ### Deployment
 Site is deployed and updated on umbrellabox.cf
-however, some pages have a 500 error only on raspberry pi, not on in intelliJ\
+however, some pages have a 500 error only on raspberry pi, not on in intelliJ
 
 ### Recommendations Page
 The recommendations page gives video games at the bottom of the page that corresponds to the genre that you choose.
