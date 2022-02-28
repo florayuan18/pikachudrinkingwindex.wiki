@@ -9,7 +9,7 @@ Site is deployed and updated on umbrellabox.cf
 however, some pages have a 500 error only on raspberry pi, not on in intelliJ
 
 ### Recommendations Page
-**PURPOSE:** The recommendations page gives video games at the bottom of the page that corresponds to the genre that you choose.
+**PURPOSE:** The recommendations page gives video games at the bottom of the page that corresponds to the genre that you choose.\
 **FRONTEND CODE:** [recommendations.html](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/templates/recommendations.html)\
 **BACKEND CODE:** [recommendations.java](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/java/com/example/sping_portfolio/controllers/Recommendations.java)
 
