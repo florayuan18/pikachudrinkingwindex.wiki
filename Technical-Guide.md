@@ -29,7 +29,7 @@ Technical [Brainstorm](https://docs.google.com/document/d/1LYjTZ1j-ZUPGPqn2R9at4
 ![image](https://user-images.githubusercontent.com/89477526/155929847-837c81a4-c6eb-451a-98fe-d443d3b70868.png)
 
 
-Usage
+#Usage
 - will allow the user to search the for a certain video games.
 - filters will help the user identify the game they want using stats.
 -
