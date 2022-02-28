@@ -1,8 +1,20 @@
 # Final PBL Project Maggie Killada
 
 ## Maggie PBL Implementation
-[Video Link](https://www.loom.com/share/ad210483b3964a0fb52c35517bf4ffd7)
+[Individual Video Link](https://www.loom.com/share/ad210483b3964a0fb52c35517bf4ffd7)\
+[Team Video Link](https://www.loom.com/share/ad210483b3964a0fb52c35517bf4ffd7)
 
+**Deployment**\
+Site is deployed and updated on umbrellabox.cf
+however, some pages have a 500 error only on raspberry pi, not on in intelliJ 
+**Recommendations Page**\
+The recommendations page gives video games at the bottom of the page that corresponds to the genre that you choose.
+* I worked on the "recommendations" page controller which involved usage of an API
+* I added frontend button code for the "onclick" tag
+* I learned a bit of Javascript to create a search function
+* I used an invisible search form for the genres in the frontend
+
+![BUTTONS IMAGE](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/buttons.png)
 
 ## Maggie PBL Plan
 
@@ -12,7 +24,7 @@ I plan on creating a recommendations page than sorts through an API of videogame
 Key Features:
 * buttons for each genre
 * cards that show up at the bottom of the page pertaining to the genre
-* using javascript scroll reveal for the cards display
+* using Javascript Scroll Reveal for the cards display
 * work with web designer to design frontend (html for "recommendations" page)
 
 ![CARDS IMAGE](https://github.com/florayuan18/pikachudrinkingwindex/blob/master/src/main/resources/static/images/cards.png)
