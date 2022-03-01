@@ -1,7 +1,8 @@
 # Final PBL Project Maggie Killada
 
 ## Team Links
-* DATABASE CODE: https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/java/com/example/sping_portfolio/controllers/Login
+* DATABASE CODE: https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/java/com/example/sping_portfolio/controllers/Login & 
+https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/java/com/example/sping_portfolio/SQL
 
 * SASSY DESIGN: https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/resources/static/scss
 
