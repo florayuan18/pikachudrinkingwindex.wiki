@@ -1,10 +1,13 @@
 # Final PBL Project Maggie Killada
 
 ## Team Links
-DATABASE CODE: https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/java/com/example/sping_portfolio/controllers/Login\
-SASSY DESIGN: https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/resources/static/scss\
-DESIGN GUIDE: https://github.com/florayuan18/pikachudrinkingwindex/wiki/Design-Guide\
-DEPLOYMENT GUIDE:https://github.com/florayuan18/pikachudrinkingwindex/wiki/Deployment-Guide\
+* DATABASE CODE: https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/java/com/example/sping_portfolio/controllers/Login
+
+* SASSY DESIGN: https://github.com/florayuan18/pikachudrinkingwindex/tree/master/src/main/resources/static/scss
+
+* DESIGN GUIDE: https://github.com/florayuan18/pikachudrinkingwindex/wiki/Design-Guide
+
+* DEPLOYMENT GUIDE: https://github.com/florayuan18/pikachudrinkingwindex/wiki/Deployment-Guide
 
 ## Maggie PBL Implementation
 [Individual Video Link](https://www.loom.com/share/ad210483b3964a0fb52c35517bf4ffd7)\
